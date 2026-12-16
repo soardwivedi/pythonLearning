@@ -19,3 +19,11 @@ y = "is "
 z = "awasome"
 
 print(x + y + z)
+
+
+# For numbers, the + character works as a mathematical operator:
+
+x = 5
+y = 7
+
+print(x + y)
