@@ -46,3 +46,24 @@ def myFunction():
 myFunction()
 
 print("Python is " + y + " language.")
+
+
+# Also, use the global keyword if you want to change a global variable inside a function.
+# 
+# Example
+# To change the value of a global variable inside a function, refer to the variable by using the global keyword:
+
+x = "awasome"
+
+print("wow, its " + x)
+ 
+def myFunction():
+    global x
+    x = "fantastic"
+    print("Python is " + x) 
+    
+myFunction()
+
+print("Python is " + x + " language.")
+
+
