@@ -1,3 +1,4 @@
+
 x = 5
 
 print(type(x))
@@ -6,3 +7,4 @@ print(type(x))
 # Note : TypeError: can only concatenate str (not "int") to str. So, above is wrong.
 
 print(x)
+
