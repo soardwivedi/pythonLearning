@@ -31,3 +31,18 @@ def myFunc():
 myFunc();
 
 print("Python is " + x)
+
+
+# The global Keyword
+# Normally, when you create a variable inside a function, that variable is local, and can only be used inside that function.
+# To create a global variable inside a function, you can use the global keyword.
+
+# If you use the global keyword, the variable belongs to the global scope:
+
+def myFunction():
+    global y 
+    y = "mast"
+    print("Python " + y + " language hai.")
+myFunction()
+
+print("Python is " + y + " language.")
