@@ -105,3 +105,11 @@ print("Ram" in txt)
 txt = "The best things in life are free!"
 print("expensive" not in txt)
 print("thin" not in txt)
+
+# Use it in an if statement:
+# print only if "expensive" is NOT present:
+
+txt = "The best thing in life are free!" 
+if "expensive" not in txt:
+    print("No 'expensive' is not present.")
+
