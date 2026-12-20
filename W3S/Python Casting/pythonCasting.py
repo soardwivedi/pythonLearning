@@ -34,3 +34,25 @@ print(x)
 print(y)
 print(z)
 print(w)
+
+
+print(type(x))
+print(type(y))
+print(type(z))
+print(type(w))
+
+# string
+
+x = str("s1")
+y = str(2)
+z = str(3.0)
+
+
+print(x)
+print(y)
+print(z)
+
+print(type(x))
+print(type(y))
+print(type(z))
+
