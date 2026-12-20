@@ -78,4 +78,6 @@ for x in "banana":
 # String Length
 # To get the length of a string, use the len() function.
 
-a = Hello 
+a = "Hello World" 
+
+print(len(a))
