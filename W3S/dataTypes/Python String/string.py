@@ -81,3 +81,16 @@ for x in "banana":
 a = "Hello World" 
 
 print(len(a))
+
+# Check String
+# To check if a certain phrase or character is present in a string, we can use the keyword in.
+
+# Check if "free" is present in the following text:
+
+txt = "The best thing in life are free!"
+
+print("free" in txt)
+
+print("ree" in txt)
+
+print("i" in txt)
