@@ -63,3 +63,19 @@ a = "Hello World"
 print(a[0])
 print(a[5])
 print(a[6])
+
+
+# Looping through a String.
+
+# Since strings are arrays, we can loop through the characters in a string, with a for loop.
+
+# Loop through the letters in the word "banana":
+
+for x in "banana":
+    print(x)
+    
+    
+# String Length
+# To get the length of a string, use the len() function.
+
+a = Hello 
