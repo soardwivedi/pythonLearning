@@ -97,6 +97,8 @@ print("i" in txt)
 print("Ram" in txt)
 
 
+if "free" in text:
+    print("'Free' is present.")
 # Check if Not.
 # To check if a certain phrase or character is NOT present in a string, we can use the keyword not in.
 
