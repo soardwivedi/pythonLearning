@@ -31,3 +31,14 @@ print(a.strip())
 a = "Hello, World!"
 
 print(a.replace("W", "J"))
+
+
+# Split String
+# The split() method returns a list where the text between the specified separator becomes the list items.
+
+# Example
+# The split() method splits the string into substrings if it finds instances of the separator:
+
+a = "He,llo, Wor,ld"
+
+print(a.split(","))
