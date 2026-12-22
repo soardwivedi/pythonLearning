@@ -51,3 +51,12 @@ txt = f"the price is {price: .2f} Dollers."
 
 print(txt)
 
+# A placeholder can contain Python code, like math operations:
+
+# Example
+# Perform a math operation in the placeholder, and return the result:
+
+txt = f"The Price is {20 * 99} Rupees"
+
+print(txt)
+
