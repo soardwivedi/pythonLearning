@@ -19,3 +19,11 @@ import numpy as np
 array = np.array([1, 2, 3, 4])
 
 print(array)
+
+# Checking NumPy Version
+# The version string is stored under __version__ attribute.
+
+# Example
+# import numpy as np
+
+# print(np.__version__)
