@@ -38,3 +38,19 @@ arr = np.array(42)
 
 print(arr)
 
+# /1-D arrays
+# an array that has 0-D arrays as its elements is called uni-dimensional or 1-D array.
+
+arr = np.array([1, 2, 3, 4, 5])
+
+print(arr)
+
+# 2-D Arrays
+# an array that has 1-D arrays as its elements is called a 2-D array
+# These are offten used to represent a matrix (a table or numbers with rows and columns)
+
+# NumPy has functions for matrx math in the numpy.linalg module
+
+# create a 2-D array containing two arrays with the values 1, 2, 3, and 4, 5, 6.
+
+arr = np.array([[1, 2, 3], [4, 5, 6]])
