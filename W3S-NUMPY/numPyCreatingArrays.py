@@ -84,4 +84,13 @@ print(c.ndim)
 print(d.ndim)
 
 # Higher Dimension arrays
-# An array 
+# An array can have any number of dimensions.
+# When the array is created, you can define the number of dimensions by using the ndmin argument.
+
+# Example 
+# Create an array with 5 dimension and verify that it has 5 dimension.
+
+arr = np.array([1, 2, 3, 4], ndmin=5)
+
+print(arr)
+print("Number of dimensions : ", arr.ndim)
