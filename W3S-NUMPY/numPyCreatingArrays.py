@@ -65,3 +65,23 @@ arr = np.array([[1, 2, 3], [4, 5, 6]])
 arr = np.array([[[1, 2, 3], [4, 5, 6]], [[1, 2, 3], [4, 5, 6]]])
                
 print(arr)
+
+# Check Number of Dimensions
+
+# NumPy array have an ndim attribute that returns an integer that tells us how many dimension the array has.
+
+# Check how many dimensions the arrays have:
+
+a = np.array(42)
+b = np.array([1, 2, 3, 4, 5])
+c = np.array([[1, 2, 3], [4, 5, 6]])
+d = np.array([[[1, 2, 3], [4, 5, 6]], [[1, 2, 3], [4, 5, 6]]])
+
+
+print(a.ndim)
+print(b.ndim)
+print(c.ndim)
+print(d.ndim)
+
+# Higher Dimension arrays
+# An array 
